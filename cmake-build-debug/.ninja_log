@@ -1,0 +1,6 @@
+# ninja log v5
+5	372	7767862997817089	CMakeFiles/MemoryManagement.dir/main.cpp.obj	48efbe91f44f29
+0	832	7767863002412421	CMakeFiles/MemoryManagement.dir/mmap_demo.c.obj	c00caa474dd3daaf
+2	87	7767865857210400	MemoryManagement.exe	fcda7db94e5db4cc
+3	1225	7767874123796185	CMakeFiles/MemoryManagement.dir/mmap_demo.c.obj	c00caa474dd3daaf
+1226	1365	7767874125679946	MemoryManagement.exe	fcda7db94e5db4cc
